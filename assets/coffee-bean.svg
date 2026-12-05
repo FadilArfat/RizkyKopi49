@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 130">
+  <defs>
+    <linearGradient id="bean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#765033"/>
+      <stop offset=".42" stop-color="#3a2417"/>
+      <stop offset="1" stop-color="#160d08"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f1c58b" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#f1c58b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M45 5 C65 5 82 27 83 56 C84 86 68 119 47 125 C25 130 8 106 7 76 C5 44 22 9 45 5Z" fill="url(#bean)" stroke="#26160e" stroke-width="2"/>
+  <path d="M40 10 C23 23 17 43 20 62 C23 81 35 93 38 108 C40 116 39 121 36 125" fill="none" stroke="url(#shine)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Natural curved center crease, not a straight seam. -->
+  <path d="M49 9 C31 25 32 39 43 53 C55 68 59 80 49 94 C43 103 39 113 43 123" fill="none" stroke="#c18b58" stroke-opacity=".9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M53 13 C40 28 41 40 50 53 C61 69 64 80 55 94" fill="none" stroke="#160d08" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+</svg>
